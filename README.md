@@ -157,6 +157,11 @@ Demo text, names, prices and award names are fictional sample content.
 
 ## Changelog
 
+**1.0.1**
+
+- The closing call to action now meets the footer directly: the extra body-coloured strip and the doubled padding between them are gone.
+- Pages that end with the small page CTA get the same flush footer.
+
 **1.0.0**
 
 - First public release.

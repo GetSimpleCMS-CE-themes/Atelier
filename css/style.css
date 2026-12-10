@@ -1979,6 +1979,17 @@ iframe {
     margin-top: clamp(2rem, 5vw, 4rem);
 }
 
+/* A closing CTA sits straight on the footer: no body-coloured strip between
+   two surface blocks, and no doubled padding above the footer. */
+main:has(> .section--cta:last-child) + .site-foot,
+main:has(> .page-cta:last-child) + .site-foot {
+    margin-top: 0;
+}
+
+main:has(> .section--cta:last-child) > .section--cta {
+    padding-bottom: clamp(2.6rem, 5vw, 4.6rem);
+}
+
 .site-foot__grid {
     display: grid;
     grid-template-columns: 1.4fr .8fr 1fr;
