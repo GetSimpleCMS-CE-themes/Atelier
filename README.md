@@ -155,6 +155,14 @@ Demo text, names, prices and award names are fictional sample content.
 - Theme files are self-contained; GetSimple core is not modified.
 - Tested in Chromium at 360, 390, 768, 1100 and 1440 px, light and dark, with and without SimplePress.
 
+## Preview images
+
+`images/screenshot.png` is a 1280×840 capture of the demo home page.
+`images/thumb.png` is the 704×576 catalogue thumbnail (11:9): the whole
+screenshot scaled to 704 px wide, with the remaining height filled with the page
+background, so nothing is cropped or stretched. It stays sharp on high-density
+screens when a theme directory shows it around 350 px wide.
+
 ## Changelog
 
 **1.0.1**
